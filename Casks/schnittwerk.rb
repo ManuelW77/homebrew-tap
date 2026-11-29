@@ -1,6 +1,6 @@
 cask "schnittwerk" do
-  version "0.4.1"
-  sha256 "6004c6b98ac058760d97e60881630150a0497ef538c81e96ca2baa320a09cf58"
+  version "1.0.0"
+  sha256 "fa4ad5f1e7c692c2170fefc8c5271d84fd15a5f6ea780da16abced9523e23310"
 
   url "https://github.com/ManuelW77/Schnittwerk/releases/download/v#{version}/Schnittwerk-#{version}.dmg"
   name "Schnittwerk"
